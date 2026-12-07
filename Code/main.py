@@ -280,8 +280,8 @@ def menuDebut() -> None :
     clearConsole()
     ALaLigne(3)
 
-    # === SAE 1.01 LASPOUJAS & ORLIANGE ===
-    print(f"{Couleur.ROUGE_VIF}=== SAE 1.01 LASPOUJAS & ORLIANGE ==={Couleur.RESET}")
+    # === SAE 1.01 LASPOUJAS ===
+    print(f"{Couleur.ROUGE_VIF}=== SAE 1.01 LASPOUJAS ==={Couleur.RESET}")
 
     ALaLigne(1)
 
